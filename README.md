@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Akhil 👋</h1>
+<h1 align="center">Hi, I'm Akhileshwar Mittpelly 👋</h1>
 
 <p align="center">
 B.Tech AI/ML (2026) · Building with cloud, backend, and applied ML
